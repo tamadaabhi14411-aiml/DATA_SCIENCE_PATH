@@ -10,8 +10,6 @@ Data Science and AI applications.
 - 🎓 B.Tech – Artificial Intelligence & Machine Learning
 - 🐍 Learning Python, SQL, Data Science & Machine Learning
 - 📊 Interested in Data Science and AI
-- 🤖 Building AI-powered applications
-- 🔭 Currently working on NEXORA AI OS
 - 📚 Continuously improving my ML and programming skills
 
 ## 🛠️ Skills
