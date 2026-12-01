@@ -1,18 +1,18 @@
-# Hi, I'm Tamada Abhi 👋
+# Hi, I'm Tamada Abhi
 
 ### AI/ML Student | Aspiring Data Scientist
 
 I'm a B.Tech AI & ML student focused on building practical
 Data Science and AI applications.
 
-## 🚀 About Me
+## About Me
 
-- 🎓 B.Tech – Artificial Intelligence & Machine Learning
-- 🐍 Learning Python, SQL, Data Science & Machine Learning
-- 📊 Interested in Data Science and AI
-- 📚 Continuously improving my ML and programming skills
+- B.Tech – Artificial Intelligence & Machine Learning
+- Learning Python, SQL, Data Science & Machine Learning
+- Interested in Data Science and AI
+- Continuously improving my ML and programming skills
 
-## 🛠️ Skills
+## Skills
 
 ### Programming
 - Python
@@ -38,7 +38,7 @@ Data Science and AI applications.
 - Jupyter / Google Colab
 - MongoDB
 
-## 📌 Featured Projects
+## Featured Projects
 
 ### NEXORA AI OS
 AI-powered platform combining career development,
@@ -51,7 +51,7 @@ AI-powered application designed to help reduce food waste.
 Exploratory data analysis and machine learning projects
 using real-world datasets.
 
-## 📈 Currently Learning
+## Currently Learning
 
 - Machine Learning
 - Statistics
@@ -59,7 +59,8 @@ using real-world datasets.
 - Generative AI
 - Data Structures & Algorithms
 
-## 🤝 Connect With Me
+## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/tamada-abhi-042b18380
 - GitHub: tamadaabhi14411-aiml
+- phone no:6303838063
